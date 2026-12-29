@@ -1,42 +1,100 @@
-# OpsMind AI
 
-## Intelligent Reliability & Developer Platform
+# OpsMind AI – System Health Monitoring
 
-OpsMind AI is a hands-on DevOps, SRE and Platform
-Engineering project designed to demonstrate infrastructure
-automation, observability, reliability engineering and
-AI-powered incident analysis.
+## Overview
 
-## Project Objectives
+A Python-based system health monitoring project developed
+to demonstrate infrastructure monitoring, Linux troubleshooting,
+exception handling, and incident management.
 
-- Infrastructure and application monitoring
-- Python and Bash automation
-- Containerization using Docker
-- Kubernetes orchestration
-- Infrastructure as Code using Terraform
-- CI/CD pipeline automation
-- Observability using Prometheus, Grafana and Loki
-- Incident management and root cause analysis
-- SLI, SLO and error budget management
-- Automated remediation and self-healing
-- GitOps using Argo CD
-- Internal Developer Platform using Backstage
-- AI-powered incident analysis using RAG
+## Implemented Features
 
-## Development Environment
+- CPU utilization monitoring.
+- Memory utilization monitoring.
+- Root filesystem monitoring.
+- Windows C and D drive monitoring through WSL2.
+- Threshold-based health classification.
+- Overall system health assessment.
+- Exception handling for unavailable filesystem paths.
+- Assertion-based validation of health classification logic.
 
-- Ubuntu 24.04 LTS (WSL2)
-- Python 3.12
-- Docker
-- Git
-- Visual Studio Code
+## Technologies Used
 
-## Project Status
+| Technology | Purpose |
+|------------|---------|
+| Python 3.12 | Monitoring and automation |
+| psutil | System metrics collection |
+| Ubuntu 24.04 LTS | Linux environment |
+| WSL2 | Windows and Linux integration |
+| Git and GitHub | Version control |
 
-Under active development.
+## Repository Structure
 
-## Current Phase
+```text
+opsmind-ai-devops-platform/
+├── docs/
+│   └── incidents/
+│       ├── INC-001-high-disk-utilization.md
+│       └── INC-002-docker-permission-denied.md
+├── monitoring/
+│   └── system_monitor.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
-Phase 1: Infrastructure preparation and Python-based
-system monitoring.
+## Installation and Execution
+
+Clone the repository:
+
+```bash
+git clone https://github.com/das28/opsmind-ai-devops-platform.git
+cd opsmind-ai-devops-platform
+```
+
+Create a virtual environment and install dependencies:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Run the monitoring script:
+
+```bash
+python monitoring/system_monitor.py
+```
+
+## Health Classification
+
+| Status | Description |
+|--------|-------------|
+| HEALTHY | Utilization below the warning threshold |
+| WARNING | Utilization reaches the warning threshold |
+| CRITICAL | Utilization reaches the critical threshold |
+| UNKNOWN | Metric is unavailable |
+
+## Incident Reports
+
+| Incident | Description | Status |
+|----------|-------------|--------|
+| INC-001 | High disk utilization | Mitigated |
+| INC-002 | Docker socket permission denied | Resolved |
+
+The incident reports document infrastructure issues,
+troubleshooting steps, root causes, and corrective actions.
+
+## Validation
+
+The health classification logic has been validated using
+Python assertions for all four health statuses.
+
+## Author
+
+**Prarthana Das**
+
+DevOps Engineer
+
+[GitHub Profile](https://github.com/das28)
 
