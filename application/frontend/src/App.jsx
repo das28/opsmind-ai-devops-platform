@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import DashboardLayout from "./layouts/DashboardLayout";
 import Dashboard from "./pages/Dashboard";
 import "./App.css";
+import Containers from "./pages/Containers";
 
 function ComingSoon({ title }) {
   return (
@@ -21,7 +22,7 @@ export default function App() {
           <Route index element={<Dashboard />} />
           <Route path="ai-assistant" element={<ComingSoon title="AI Assistant" />} />
           <Route path="incidents" element={<ComingSoon title="Incidents" />} />
-          <Route path="containers" element={<ComingSoon title="Containers" />} />
+          <Route path="containers" element={<Containers />} />
           <Route path="kubernetes" element={<ComingSoon title="Kubernetes" />} />
           <Route path="pipelines" element={<ComingSoon title="Pipelines" />} />
           <Route path="monitoring" element={<ComingSoon title="Monitoring" />} />
